@@ -3,7 +3,11 @@ KAGA can be integrated with Discord via YuuBot. KAGA when integrated will report
 Status reports occur at the start of the script, end of the script and every time it finishes one cycle. Crashes are reported after the crash log has been saved.
 
 ## Prerequisite
-It is necessary to join the KCA-KAGA discord in order to use this feature. You can join it [here](https://discord.gg/2tt5Der), or click on the `Report script status via Discord` text under the `Preferences` tab in KAGA.
+It is necessary to join the KCA-KAGA discord in order to use this feature. You can join here: 
+
+[<img src="https://discordapp.com/assets/fc0b01fe10a0b8c602fb0106d8189d9b.png" alt="alt text" width="200px">](https://discord.gg/2tt5Der)
+
+or click on the `Report script status via Discord` text under the `Preferences` tab in KAGA.
 
 ## Commands
 
