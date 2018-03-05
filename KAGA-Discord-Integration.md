@@ -38,10 +38,10 @@ You can use commands to communicate with Yuubot. They are:
 
    Green would mean the script is running.
 
-   ![Script Online](https://i.imgur.com/6eKCVwI.png?raw=true)
+   ![Script Online](https://i.imgur.com/69cmauE.png?raw=true)
 
    Red would mean that KAGA is offline and no script is running.
 
-   ![Script Offline](https://i.imgur.com/ty2yQMk.png?raw=true)
+   ![Script Offline](https://i.imgur.com/YLn2NiQ.png?raw=true)
 
 **Please do take into account the last updated time of the status report, if the message is Green but the last updated time was 20 mins ago, then maybe your script has gotten stuck somewhere in the game or your internet dropped and KAGA was unable to report its status to YuuBot.**
