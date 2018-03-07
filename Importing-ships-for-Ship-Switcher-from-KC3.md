@@ -1,6 +1,6 @@
 ## Prerequisites
 
-A browser that supports the KC3 extension. Any Chrome based browser can work with KC3 eg. [Google Chrome](https://www.google.com/chrome/), [Chromium](https://chromium.woolyss.com/) or [Opera](https://www.opera.com/download)
+A browser that supports the KC3 extension. For example : [Google Chrome](https://www.google.com/chrome/), [Chromium](https://chromium.woolyss.com/) or [Opera](https://www.opera.com/download)
 
 ## Install KC3
 
