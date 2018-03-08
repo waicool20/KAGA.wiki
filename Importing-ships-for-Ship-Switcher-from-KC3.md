@@ -16,9 +16,11 @@ When the installation is complete, open Kancolle via KC3 in order for KC3 to ret
 
 2. Under Ships, select Ship List. You will be presented with a list of ships you own.
 
-3. Right click anywhere on the page and select the `Save as...` option to save the page as a HTML file. Save it to a location you will remember for further usage.
+3. Make sure that no ships are filtered. If you are unsure, please refer to the `Option & Filter` section. Alternately, you can press on the `Reset All` button highlighted in blue.
 
-   ![KC3 Save ShipList HTML](https://i.imgur.com/QXyxevM.png?raw=true)
+    ![KC3 Save ShipList HTML](https://i.imgur.com/jyrwil2.png?raw=true)
+
+4. Right click anywhere on the page and select the `Save as...` option to save the page as a HTML file. Save it to a location you will remember for further usage.
 
 ## Importing the KC3 Shiplist to KAGA
 
