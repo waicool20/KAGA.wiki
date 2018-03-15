@@ -24,11 +24,12 @@ If you have any of them missing, please download them from these respective link
 ## Windows Users
 Now that we have everything necessary downloaded and installed, it is time to setup KAGA so that it can be used. Start by noting where did you download and install the files, as you will need them to setup KAGA.
 
-1. Open KAGA. You should be greeted with the image below:
+1. Open KAGA. You should be greeted with an initial setup window.
+
+2. Press the `Choose File` button. For the first box, You will need to find the `sikuli.jar` file. It should be located at where you installed the sikuli file you downloaded beforehand. 
 
    ![I was wrong when i thought we din't need to do this](https://i.imgur.com/9kf4vEb.png?raw=true)
 
-2. Press the `Choose File` button. For the first box, You will need to find the `sikuli.jar` file. It should be located at where you installed the sikuli file you downloaded beforehand. 
 
 3. Now that you have selected the right sikuli file, press the second choose file button to select the KCA-kai root folder.
 
