@@ -1,4 +1,4 @@
-KAGA can be integrated with Discord via YuuBot. KAGA when integrated will report stats updates such as sorties ran, total expedition sent and return, and many more to YuuBot, any crashes that occur will also be notified to the user using private messages with the last 15 lines of the log to help give some basic idea why it occurred.
+KAGA can be integrated with Discord via YuuBot. KAGA when integrated will report stats updates such as sorties ran, total expedition sent and return, and many more to YuuBot, any crashes that occur will also be notified to the user using private messages with the last few lines of the log to help give some basic idea why it occurred.
 
 Status reports occur at the start of the script, end of the script and every time it finishes one cycle. Crashes are reported after the crash log has been saved.
 
