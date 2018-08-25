@@ -14,7 +14,7 @@ If you have any of them missing, please download them from these respective link
 
 [KCA-Kai](https://github.com/mrmin123/kcauto-kai)
 
-[Redownload and Install Sikuli](https://raiman.github.io/nightly.html)
+[Redownload Sikuli (Get the sikulix.jar file)](https://raiman.github.io/SikuliX1/downloads.html)
 
 [Java JRE 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
 
